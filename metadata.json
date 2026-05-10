@@ -1,0 +1,6 @@
+{
+  "name": "Remix: Sheet Calculator",
+  "description": "Calculate how many smaller sheets can be cut from a larger sheet of paper with different units and layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
